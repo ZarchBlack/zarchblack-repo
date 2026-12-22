@@ -8,7 +8,7 @@ Official package repository for the ZarchBlack Linux distribution.
 
 ```bash
 sudo pacman-key --add zarchblack-signing.key
-sudo pacman-key --lsign-key C737412EBB361BEAA31918EE5BF604554E3F6D24
+sudo pacman-key --lsign-key DEBADD83901B6EB3E87E3CE99EE4CCF1B83CA149
 ```
 
 Or via the keyring package (recommended after first install):
@@ -42,10 +42,10 @@ sudo pacman -S zarchblack-keyring
 ## Signature Verification
 
 All packages and database files are signed with:
-- **Key ID:** `5BF604554E3F6D24`
+- **Key ID:** `9EE4CCF1B83CA149`
 - **Algorithm:** RSA 4096-bit
-- **Owner:** Zero7x (ZarchBlack Official Signing Key)
-- **Expires:** 2 years from creation
+- **Owner:** ZarchBlack Repo Signing <security@zarchblack.org>
+- **Key (current):** `DEBADD83901B6EB3E87E3CE99EE4CCF1B83CA149` (expires 2028-12-20)
 
 ## Maintainer
 
