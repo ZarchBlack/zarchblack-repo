@@ -10,3 +10,4 @@ x86_64/*.pkg.tar.xz.sig
 *.pem
 *.sig
 *signing*
+*.old
