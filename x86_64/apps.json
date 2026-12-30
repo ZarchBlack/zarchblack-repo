@@ -325,14 +325,14 @@
       "name_en": "ZFile Manager",
       "name_ar": "مدير الملفات ZFile",
       "package": "zfile-manager",
-      "version": "1.1.1-1",
+      "version": "1.1.1-2",
       "description": "File manager of the ZarchBlack distribution (PySide6)",
       "category": "system",
       "tech": "python-pyside6",
       "source_dir": "apps/zfile-manager",
       "pkgbuild": "PKGBUILD",
-      "archive": "archives/zfile-manager-1.1.1-20261230.tar.zst",
-      "archive_sha256": "dd6aefca50a58ea3793565885024b0671a7f12d06e3f7259b1031d608831ef0d"
+      "archive": "archives/zfile-manager-1.1.1-2-20261230.tar.zst",
+      "archive_sha256": "dfced0e348bb99ae64eb017160916342ae317481367cd4bd8779179d4a47c9b3"
     },
     {
       "id": "zarchblack-passwords",
